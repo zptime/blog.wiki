@@ -280,3 +280,7 @@ handleReset() {
   });
 }
 ```
+
+整体效果如下所示：
+
+![整体效果如下](https://github.com/zptime/resources/blob/master/images/transfer/ic_tree_3.png)
