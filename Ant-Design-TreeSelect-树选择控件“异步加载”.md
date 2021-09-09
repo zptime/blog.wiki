@@ -278,3 +278,8 @@ console.log(treeList);
   };
 </script>
 ```
+参考文档：
+
+[JS 树结构操作:查找、遍历、树结构和列表结构相互转换](http://www.fly63.com/article/detial/6704)
+
+[JavaScript 实现 DOM 树的深度优先遍历和广度优先遍历](https://www.huaweicloud.com/articles/12648389.html)
