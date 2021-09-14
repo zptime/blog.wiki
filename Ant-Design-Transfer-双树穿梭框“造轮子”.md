@@ -1,6 +1,6 @@
 工作不息，代码不止呀，我又双叒叕来了。
 
-之前实现了列表穿梭框和单树穿梭框，这一次主要是实现完整的树形穿梭框，即穿梭框左侧和右侧都是树形结构，而且有联动关系，还是用于省市选择。
+之前实现了列表穿梭框和单树穿梭框，这一次主要是实现完整的树形穿梭框，即穿梭框左侧和右侧都是树形结构，而且父子节点有联动关系，还是用于城市选择。
 
 实现效果如图所示：
 
@@ -12,6 +12,7 @@
 2. 父子节点有联动关系，可进行全选、半选、全不选
 3. 已被选择的数据会移动到右侧，在左侧中不显示
 4. 本质上是对数据进行处理
+5. 用于城市选择，虽然展示数据结构，但实际返回还是城市数据
 
 以下代码展示中，穿梭框左右侧处理基本是一样的，仅以左侧源数据框为例
 
@@ -444,3 +445,45 @@ this.provinceData = rightSource;
 ```
 
 ![实现效果](https://github.com/zptime/resources/blob/master/images/transfer/ic_transfer_4.png)
+
+## 函数改造
+
+之前的函数`filterSourceTree`，`filterTargetTree`同时对关键词和目标数据进行了过滤处理，比较粗糙，而且当时只针对了二级树结构，扩展性不强。接下来对其进行了改造优化。
+
+具体函数可见：[前端树结构数据常用操作汇总]()
+
+### 源数据处理
+
+```js
+computed: {
+  // 源数据
+  self_from_data() {
+    // 选中数据过滤
+    let from_array = filterSourceTreeFn(this.data_source, this.target_keys);
+    // 关键词过滤
+    if (this.filterFrom) {
+      from_array = filterKeywordTreeFn(from_array, this.filterFrom);
+    }
+    return from_array;
+  },
+}
+```
+
+![实现效果](https://github.com/zptime/resources/blob/master/images/transfer/ic_transfer_8.png)
+
+### 目标数据处理
+
+```js
+computed: {
+  // 目标数据
+  self_to_data() {
+    // 选中数据保留
+    let to_array = filterTargetTreeFn(this.data_source, this.target_keys);
+    // 关键词过滤
+    if (this.filterTo) {
+      to_array = filterKeywordTreeFn(to_array, this.filterTo);
+    }
+    return to_array;
+  },
+}
+```
