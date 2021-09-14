@@ -10,35 +10,35 @@
 
 2. 单树穿梭框
 
-   (1) 基础介绍：基于`Ant Transfer`稍加改造而成，左侧是省市列表，右侧仅展示城市数据
+   基础介绍：基于`Ant Transfer`稍加改造而成，左侧是省市列表，右侧仅展示城市数据
 
-   (2) [代码展示](https://github.com/zptime/blog/issues/4)
+   (1) [代码展示](https://github.com/zptime/blog/issues/4)
 
-   (3) [实例演示](https://github.com/zptime/blog/issues/5)
+   (2) [实例演示](https://github.com/zptime/blog/issues/5)
 
-   (4) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E7%9C%81%E5%B8%82%E7%A9%BF%E6%A2%AD%E6%A1%86)
+   (3) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E7%9C%81%E5%B8%82%E7%A9%BF%E6%A2%AD%E6%A1%86)
 
 3. [省市]双树穿梭框
 
-   (1) 基础介绍：仿造原组件“造轮子”，左右侧均是省市列表数据。仅支持二级的省市穿梭框：已选数据不在源数据框显示
+   基础介绍：仿造原组件“造轮子”，左右侧均是省市列表数据。仅支持二级的省市穿梭框：已选数据不在源数据框显示
 
-   (2) [代码展示](https://github.com/zptime/blog/issues/6)
+   (1) [代码展示](https://github.com/zptime/blog/issues/6)
 
-   (3) [实例演示](https://github.com/zptime/blog/issues/7)
+   (2) [实例演示](https://github.com/zptime/blog/issues/7)
 
-   (4) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E5%8F%8C%E6%A0%91%E7%A9%BF%E6%A2%AD%E6%A1%86%E2%80%9C%E9%80%A0%E8%BD%AE%E5%AD%90%E2%80%9D)
+   (3) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E5%8F%8C%E6%A0%91%E7%A9%BF%E6%A2%AD%E6%A1%86%E2%80%9C%E9%80%A0%E8%BD%AE%E5%AD%90%E2%80%9D)
  
 4. [部门]双树穿梭框：支持部门 n 级的部门穿梭框：已选数据仍在源数据框显示，但是禁止操作，而且显示已配置
 
 5. 列表穿梭框
 
-   (1) 基础介绍：“造轮子”，新版 UI 穿梭框，用于职级列表。去除了中间的左右移动，直接选中右移，删除左移动；已选数据显示已配置，禁止操作；支持关键词过滤。
+   基础介绍：“造轮子”，新版 UI 穿梭框，用于职级列表。去除了中间的左右移动，直接选中右移，删除左移动；已选数据显示已配置，禁止操作；支持关键词过滤。
 
-   (2) [代码展示](https://github.com/zptime/blog/issues/2)
+   (1) [代码展示](https://github.com/zptime/blog/issues/2)
 
-   (3) [实例演示](https://github.com/zptime/blog/issues/3)
+   (2) [实例演示](https://github.com/zptime/blog/issues/3)
 
-   (4) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E7%A9%BF%E6%A2%AD%E6%A1%86%E7%BB%84%E4%BB%B6%E2%80%9C%E9%80%A0%E8%BD%AE%E5%AD%90%E2%80%9D)
+   (3) [文档说明](https://github.com/zptime/blog/wiki/Ant-Design-Transfer-%E7%A9%BF%E6%A2%AD%E6%A1%86%E7%BB%84%E4%BB%B6%E2%80%9C%E9%80%A0%E8%BD%AE%E5%AD%90%E2%80%9D)
 
 6. [organizeTransfer]组织架构穿梭框：与接口配合，实现层级查询；与接口配合，实现过滤；支持部门和成员同时选择，当前页展示直接子部门和部门成员；查询关键词高亮；操作长度省略号。
 7. [compose]组织架构列表：
