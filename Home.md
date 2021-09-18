@@ -47,7 +47,7 @@
    (3)搜索列表：部门+职级+成员；分别分页查询；操作栏功能
 8. [PaginationSelect]select 单选选择框：支持分页，前端分页，解决卡顿问题；过滤
 9. [MultiPaginationSelect]select 多选选择框：支持分页，前端分页，解决卡顿问题；过滤
-10. [TTextArea]textarea 添加计数功能
+10. [[MTextarea]textarea 文本框添加字数计数功能](https://github.com/zptime/blog/wiki/Ant-Design-Vue-Textarea-%E2%80%9C%E5%AD%97%E6%95%B0%E7%BB%9F%E8%AE%A1%E2%80%9D)
 11. [RangeTimePicker]自定义时间选择器
 12. [TimePicker]自定义时间选择器
 13. [MultiSwitch]switch 组件
