@@ -80,4 +80,6 @@ Vue.use(VueDND);
 </style>
 ```
 
-![图示展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_3.mov)
+![视频效果展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_3.mov)
+
+![图片效果展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_5.png)
