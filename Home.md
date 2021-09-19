@@ -57,6 +57,7 @@
 ## 组件使用
 
 1. [Ant Design FormModel 表单校验](https://github.com/zptime/blog/wiki/Ant-Design-FormModel-%E8%A1%A8%E5%8D%95%E6%A0%A1%E9%AA%8C)
+2. [实用的 Vue.Draggable 拖拽插件](https://github.com/zptime/blog/wiki/%E5%AE%9E%E7%94%A8%E7%9A%84-Vue.Draggable-%E6%8B%96%E6%8B%BD%E6%8F%92%E4%BB%B6)
 
 ## 前端性能优化及重构
 
