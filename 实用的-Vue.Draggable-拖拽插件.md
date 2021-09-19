@@ -263,4 +263,6 @@ export const mockData = {
 </style>
 ```
 
-![图示展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_2.mov)
+![视频效果展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_2.mov)
+
+![图片效果展示](https://github.com/zptime/resources/blob/master/images/antDesign/ic_drag_4.png)
