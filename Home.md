@@ -60,7 +60,7 @@
 2. [实用的 Vue.Draggable 拖拽插件](https://github.com/zptime/blog/wiki/%E5%AE%9E%E7%94%A8%E7%9A%84-Vue.Draggable-%E6%8B%96%E6%8B%BD%E6%8F%92%E4%BB%B6)
 3. [实用的 vue dragging（awe dnd） 拖拽插件](https://github.com/zptime/blog/wiki/%E5%AE%9E%E7%94%A8%E7%9A%84-vue-dragging%EF%BC%88awe-dnd%EF%BC%89-%E6%8B%96%E6%8B%BD%E6%8F%92%E4%BB%B6)
 4. [前端实现 HTML 转 PDF 并导出](https://github.com/zptime/blog/wiki/%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0-HTML-%E8%BD%AC-PDF-%E5%B9%B6%E5%AF%BC%E5%87%BA)
-5. [前端性能优化之重构方案和计划]()
+5. [前端性能优化之重构方案和计划](https://github.com/zptime/blog/wiki/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E4%B9%8B%E9%87%8D%E6%9E%84%E6%96%B9%E6%A1%88%E5%92%8C%E8%AE%A1%E5%88%92)
 6. [权限控制]()
 
 ## 权限控制（自定义指令实现）
