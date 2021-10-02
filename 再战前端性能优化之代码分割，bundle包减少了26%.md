@@ -132,9 +132,9 @@ module.exports = {
 
 分析结果：总包大小仍然为 4.85MB，入口文件为 3.23MB，`都没变`；所以没必要单独提取出来了，反而增加请求数，最终还是`以第二次的打包配置为准`
 
-![图示展示](https://github.com/zptime/resources/blob/master/images/performance/ic_compare_12_2.png)
+![图示展示](https://github.com/zptime/resources/blob/master/images/performance/ic_compare_12_6.png)
 
-![图示展示](https://github.com/zptime/resources/blob/master/images/performance/ic_compare_12_3.png)
+![图示展示](https://github.com/zptime/resources/blob/master/images/performance/ic_compare_12_7.png)
 
 参考文档：
 
