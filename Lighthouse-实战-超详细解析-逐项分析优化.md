@@ -1,4 +1,4 @@
-
+# Lighthouse 实战 超详细解析 逐项分析优化
 
 ## 前言
 
@@ -279,6 +279,8 @@ HTTP/2 提供了许多优于 HTTP/1.1 的优点，包括二进制标头和多路
 - No issues in the Issues panel in Chrome Devtools（Chrome Devtools “Issues” 面板中没有未解决的问题）
 
 ## SEO(搜索引擎优化)
+
+![图示展示](https://github.com/zptime/resources/blob/master/images/lighthouse/ic_11.png)
 
 - Crawling and Indexing(爬取和索引)
   - Links are not crawlable：链接不可抓取
