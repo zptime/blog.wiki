@@ -313,13 +313,13 @@ class Person {  public readonly _name :string; // readonly，只读属性，不�
 tsc --init // 生成tsconfig.json编译配置文件tsc demo1.ts // ts文件编译为js文件，但tsconfig.json未生效tsc // 直接运行该命令，tsconfig.json生效了
 ```
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_1.png" alt="ic_tsc_1" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_1.png" alt="ic_tsc_1" style="zoom:50%;" />
 
 ```js
 { /*注意：配置文件不支持单引号，里面必须使用双引号*/ // "include": ["demo1.ts"], // 指定要编译的文件，包含文件 // "exclude": ["demo2.ts"], // 不包含的文件 // "files":["demo1.ts"], // 配置效果和include几乎一样 "compilerOptions": {    /* Visit https://aka.ms/tsconfig.json to read more about this file */    "removeComments": true, /* 去除注释 */    "strict": true, /* 严格模式 编译和书写规范 */    "noImplicitAny": false, /* 允许你的注解类型any不用特意表明。为true代表any值也需要类型注释，不然报错 */    "strictNullChecks": false, /* 不强制检查 NULL 类型 */    // "outDir": "./build", // 编译后js文件存放目录    "rootDir": "./src", // ts文件位置目录    "target":"es5" ,  // 默认是开启的，必须开启才能转换成功(es6语法转为es5语法)，和allowJs连用    "allowJs":true,   // 联通，两项都开启后，在使用tsc编译时，就会编译js文件了    "sourceMap": true, /* 位置信息文件 */    "noUnusedLocals": true, /* 无用代码提示，避免无用代码编译，减少资源浪费 */    "noUnusedParameters": true, /* 无用函数提示 */  }}
 ```
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_2.png" alt="ic_tsc_2" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_2.png" alt="ic_tsc_2" style="zoom:50%;" />
 
 ## 9.联合类型和类型保护
 
@@ -370,13 +370,13 @@ interface Waiter {  anjiao: boolean;  say: () => {};}interface Teacher {  anjiao
 // 7. 编写page.ts文件, console.log('hello world!')open page.ts // 打开文件，添加输出 tsc // 转译文件，生成build/page.js文件// 8. 浏览器中查看index.html文件，控制台会输出 “hello world！”
 ```
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_3.png" alt="ic_tsc_3" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_3.png" alt="ic_tsc_3" style="zoom:50%;" />
 
 ## TS在浏览器运行方式对比
 
 ts-node可以直接运行ts文件，但是浏览器是不能直接运行ts的，需要转成js。js有不同的规范，所以ts转js时，可以转换的目标规范也可以不同，具体配置如图所示：
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_10.png" alt="ic_tsc_10" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_10.png" alt="ic_tsc_10" style="zoom:50%;" />
 
 以下三种方式：
 
@@ -408,9 +408,9 @@ ts-node可以直接运行ts文件，但是浏览器是不能直接运行ts的，
 // src/components.tsnamespace Components {  // 子命名空间  export namespace SubComponents {    export class Test {}  }    export class Header {    constructor() {      const elem = document.createElement("div");      elem.innerText = "This is Header";      document.body.appendChild(elem);    }  }  export class Content {    constructor() {      const elem = document.createElement("div");      elem.innerText = "This is Content";      document.body.appendChild(elem);    }  }  export class Footer {    constructor() {      const elem = document.createElement("div");      elem.innerText = "This is Footer";      document.body.appendChild(elem);    }  }}// src/page.tsnamespace Home {  export class Page {    constructor() {      new Components.Header();      new Components.Content();      new Components.Footer();    }  }}// tsconfig.json文件：多文件编译成1个文件// 配置前会有page.js和components.js两个文件，配置后只有page.js一个文件{  "outFile": "./build/page.js",  // "module": "commonjs",  "module": "amd",}
 ```
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_4.png" alt="ic_tsc_4" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_4.png" alt="ic_tsc_4" style="zoom:50%;" />
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_6.png" alt="ic_tsc_6" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_6.png" alt="ic_tsc_6" style="zoom:50%;" />
 
 ## 14. import的使用
 
@@ -425,7 +425,7 @@ ts-node可以直接运行ts文件，但是浏览器是不能直接运行ts的，
 
 tsc编译后，代码都是`define`开头的(这是 amd 规范的代码，**不能直接在浏览器中运行**，**可以在 Node 中直接运行**)，这种代码在浏览器中是没办法被直接运行的，需要其他库(`require.js`)的支持。
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_5.png" alt="ic_tsc_5" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_5.png" alt="ic_tsc_5" style="zoom:50%;" />
 
 引入require，如下所示：修改后，可以正常在浏览器中显示
 
@@ -491,7 +491,7 @@ http://localhost:1234
 
 报错如下图所示：**@parcel/transformer-js**: Browser scripts cannot have imports or exports.
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_8.png" alt="ic_tsc_8" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_8.png" alt="ic_tsc_8" style="zoom:50%;" />
 
 报错原因：代码中用到了ES6的import/export，Parcel不支持
 
@@ -499,4 +499,4 @@ http://localhost:1234
 
 6. 效果展示
 
-<img src="/Users/zhangpian/Documents/projects/myremote/resources/images/typescript/ic_tsc_9.png" alt="ic_tsc_9" style="zoom:50%;" />
+<img src="https://github.com/zptime/resources/blob/master/images/typescript/ic_tsc_9.png" alt="ic_tsc_9" style="zoom:50%;" />
